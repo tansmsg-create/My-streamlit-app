@@ -1,0 +1,27 @@
+{
+	"folders": [
+		{
+			"path": "../6m-data-1.8-eda-basic"
+		},
+		{
+			"path": "../6m-data-1.6-intro-numpy"
+		},
+		{
+			"path": "../git-demo"
+		},
+		{
+			"path": "../6m-data-1.7-intro-pandas"
+		},
+		{
+			"path": "../6m-data-1.5-sql-advanced"
+		},
+		{
+			"name": "6m-data-1.9-eda-advanced",
+			"path": "../../6m-data-1.9-eda-advanced"
+		},
+		{
+			"name": "streamlit-lesson",
+			"path": "../streamlit-lesson"
+		}
+	]
+}
